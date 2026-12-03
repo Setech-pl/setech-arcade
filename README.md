@@ -8,7 +8,7 @@ Each game runs from its released disk image (ATR) in
 this site, on an emulated PAL Atari 800XL with 64 KB and the open AltirraOS.
 Nothing is installed and nothing leaves the browser; a game that saves (Void Strike 65's best scores or NEON SHIFT 65's progress) keeps its written disk in the browser's IndexedDB.
 
-Games today: **Void Strike 65** (v0.5.0) and **NEON SHIFT 65** (v1.0.1), each pinned to its released ATR and SHA-256.
+Games today: **Void Strike 65** (v0.5.1) and **NEON SHIFT 65** (v1.0.1), each pinned to its released ATR and SHA-256.
 
 ## How it works
 
@@ -71,7 +71,7 @@ Step by step: [docs/adding-a-game.md](docs/adding-a-game.md).
 One command moves a game to another release of its repo:
 
 ```bash
-npm run pin -- <game-id> <tag>                       # e.g. void-strike-65 v0.5.0
+npm run pin -- <game-id> <tag>                       # e.g. void-strike-65 v0.5.1
 npm run pin -- <game-id> <tag> --expect-sha 75cf839c # also check the hash's start
 npm run pin -- <game-id> <tag> --asset other.atr     # another asset of that release
 ```

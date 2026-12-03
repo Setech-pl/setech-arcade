@@ -1,7 +1,7 @@
-// Test knowledge for Void Strike 65 v0.5.0 - RAM addresses checked against
+// Test knowledge for Void Strike 65 v0.5.1 - RAM addresses checked against
 // the running game in the emulator spike (docs/spike-emulator.md §1, v0.2.2),
 // re-checked for v0.2.3 (only the summary's display list moved, $0B72 ->
-// $0B58), for v0.3.0 and for v0.5.0 (unchanged: the v0.5.0 build's labels
+// $0B58), for v0.3.0, for v0.5.0 and for v0.5.1 (unchanged: the v0.5.1 build's labels
 // game_state $9A, BROAD_PLAYER_HEALTH $4E5D, PLAYER_LIVES $4EAB, boss_slot
 // $6DE8, summary_display_list $0B58; the save record is still sector 599). They drive the tests only; the site
 // needs none of them.
