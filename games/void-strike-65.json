@@ -6,7 +6,7 @@
   "description": "You fly one fighter through contested space, alone, against everything that is already there: open space, then the corridor between two capital ships fighting each other, then the boss. Written in 6502 assembly and C for a PAL Atari 65XE/800XL. A pre-release: the twelve-level campaign is playable, with a boss at the end of every level.",
   "studio": "Setech Game Studio",
   "year": 2026,
-  "status": "Pre-release v0.5.1",
+  "status": "Pre-release v0.6.0",
   "screenshots": [
     { "src": "media/void-strike-65/capital-corridor.png", "alt": "The fighter between the allied and the hostile capital ship" },
     { "src": "media/void-strike-65/boss.png", "alt": "The boss: a wide armoured band firing a purple laser at the fighter" },
@@ -14,9 +14,9 @@
   ],
   "disk": {
     "repo": "Setech-pl/void-strike-65",
-    "tag": "v0.5.1",
+    "tag": "v0.6.0",
     "asset": "void-strike-65.atr",
-    "sha256": "5605850007add683c00a50b407f6034ed12b452109fb5a21270078f1aba1c6ea"
+    "sha256": "f1c4628dd91e27e93f10c924491d0d5b74a29e39ad464d163a8780d5f9611d92"
   },
   "machine": { "model": "800xl", "video": "pal", "basic": false },
   "saves": "disk",

@@ -1,7 +1,7 @@
-// Test knowledge for Void Strike 65 v0.5.1 - RAM addresses checked against
+// Test knowledge for Void Strike 65 v0.6.0 - RAM addresses checked against
 // the running game in the emulator spike (docs/spike-emulator.md §1, v0.2.2),
 // re-checked for v0.2.3 (only the summary's display list moved, $0B72 ->
-// $0B58), for v0.3.0, for v0.5.0 and for v0.5.1 (unchanged: the v0.5.1 build's labels
+// $0B58), for v0.3.0, for v0.5.0, for v0.5.1 and for v0.6.0 (unchanged: the v0.6.0 build's labels
 // game_state $9A, BROAD_PLAYER_HEALTH $4E5D, PLAYER_LIVES $4EAB, boss_slot
 // $6DE8, summary_display_list $0B58; the save record is still sector 599). They drive the tests only; the site
 // needs none of them.
@@ -14,9 +14,10 @@ export const inGameplay = { addr: GAME_STATE, value: 6 };
 // From power-on to the level-end summary, by which time the record is on the
 // disk: menu, START GAME, gameplay held invincible (hull $4E5D, lives $4EAB),
 // a bot to the boss ($6DE8 becomes a JMP at the boss entry; $0C40 was the
-// boss charset byte up to v0.3.0 - since v0.5.0 the region run loads at
-// $0C00 and its $55 there only marks ~250 frames after the entry, kept as a
-// settle delay) and through the fight, until ANTIC's
+// boss charset byte up to v0.3.0; v0.5.0-v0.5.1 waited for the region run's
+// $55 at $0C40, ~250 frames after the entry; v0.6.0's per-level runs no longer
+// put it there, so a plain 250-frame settle delay stands in) and through the
+// fight, until ANTIC's
 // display list is the summary's ($0B58). Since v0.5.0 the menu takes two
 // presses and reads its code from the disk: a press before about frame 1,320
 // is ignored, and START needs about 330 frames after the first press
@@ -39,7 +40,7 @@ hold 0x4E5D 10
 hold 0x4EAB 3
 sweep 40
 until 0x6DE8 0x4C 8000
-until 0x0C40 0x55 2000
+frames 250
 sweep 0
 hunt 0x80 0x30 0xC8 30
 untildl 0x0B58 30000
