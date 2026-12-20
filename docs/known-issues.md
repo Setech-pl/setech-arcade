@@ -47,8 +47,9 @@ Void Strike 65 **v0.2.3** (pinned before v0.3.0) also boots and plays on
 real hardware (a PAL 65XE/800XL from an SIO2SD or a disk drive), with its
 full sound. Every earlier ATR, up to v0.2.2, stopped on a red screen on a
 real Atari and loaded only in emulators with the SIO patch on. The pinned
-**v0.6.0** (region enemies, friend/foe colours, longer levels) was not
-smoke-tested on hardware before release, like v0.5.1 (2026-12-03); the last
+**v0.7.0** (region enemies on levels 4 to 12, white reserved for the
+player's ship) was not smoke-tested on hardware before release (2026-12-20),
+like v0.6.0 and v0.5.1; the last
 release its author smoke-tested on a real 65XE through an SIO2SD is v0.5.0
 (2026-12-01).
 
